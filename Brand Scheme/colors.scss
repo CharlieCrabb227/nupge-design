@@ -1,0 +1,165 @@
+// NUPGE Design System — SCSS Variables
+// Generated from tokens.json. Do not edit directly.
+
+// navy-deep — anchor #003349 (PMS 2189)
+$nupge-navy-deep-50: #F0F7FA;
+$nupge-navy-deep-100: #D5ECF6;
+$nupge-navy-deep-200: #A3DCF5;
+$nupge-navy-deep-300: #64CBF7;
+$nupge-navy-deep-400: #1DB8FC;
+$nupge-navy-deep-500: #009DE0;
+$nupge-navy-deep-600: #0080B8;
+$nupge-navy-deep-700: #02638D;
+$nupge-navy-deep-800: #044662;
+$nupge-navy-deep-900: #003349;
+
+// navy — anchor #034A74 (PMS 654)
+$nupge-navy-50: #F0F6FA;
+$nupge-navy-100: #D6EAF5;
+$nupge-navy-200: #A5D6F3;
+$nupge-navy-300: #68BFF3;
+$nupge-navy-400: #23A7F6;
+$nupge-navy-500: #068CDB;
+$nupge-navy-600: #0572B3;
+$nupge-navy-700: #065889;
+$nupge-navy-800: #034A74;
+$nupge-navy-900: #062537;
+
+// blue — anchor #345D9D (PMS 7684)
+$nupge-blue-50: #F2F4F7;
+$nupge-blue-100: #DDE4EE;
+$nupge-blue-200: #B8C8E0;
+$nupge-blue-300: #89A5D2;
+$nupge-blue-400: #5480C4;
+$nupge-blue-500: #345D9D;
+$nupge-blue-600: #2E528A;
+$nupge-blue-700: #25406A;
+$nupge-blue-800: #1B2E4B;
+$nupge-blue-900: #121C2C;
+
+// sky — anchor #5F99AF (PMS 7696)
+$nupge-sky-50: #F3F6F7;
+$nupge-sky-100: #E0E8EB;
+$nupge-sky-200: #BED2DA;
+$nupge-sky-300: #95B8C6;
+$nupge-sky-400: #5F99AF;
+$nupge-sky-500: #4B8196;
+$nupge-sky-600: #3D6A7A;
+$nupge-sky-700: #30525E;
+$nupge-sky-800: #233A43;
+$nupge-sky-900: #162327;
+
+// green — anchor #76BC21 (PMS 368)
+$nupge-green-50: #F5F8F1;
+$nupge-green-100: #E7F1DA;
+$nupge-green-200: #CFE9AF;
+$nupge-green-300: #B2E17A;
+$nupge-green-400: #94DA3E;
+$nupge-green-500: #76BC21;
+$nupge-green-600: #629C1B;
+$nupge-green-700: #4C7817;
+$nupge-green-800: #365412;
+$nupge-green-900: #20310C;
+
+// lime — anchor #CDDB00 (PMS 381)
+$nupge-lime-50: #F9FAF0;
+$nupge-lime-100: #F4F6D5;
+$nupge-lime-200: #F0F5A3;
+$nupge-lime-300: #EDF764;
+$nupge-lime-400: #EDFC1D;
+$nupge-lime-500: #CDDB00;
+$nupge-lime-600: #ACB800;
+$nupge-lime-700: #848D02;
+$nupge-lime-800: #5C6204;
+$nupge-lime-900: #353905;
+
+// Neutrals
+$nupge-neutral-50: #F7FAFC;
+$nupge-neutral-100: #EDF2F7;
+$nupge-neutral-200: #E2E8F0;
+$nupge-neutral-300: #CBD5E0;
+$nupge-neutral-400: #A0AEC0;
+$nupge-neutral-500: #718096;
+$nupge-neutral-600: #4A5568;
+$nupge-neutral-700: #2D3748;
+$nupge-neutral-800: #1A202C;
+$nupge-neutral-900: #0B0F1A;
+
+// Scale maps — useful for @each loops
+$nupge-navy-deep: (
+  '50': #F0F7FA,
+  '100': #D5ECF6,
+  '200': #A3DCF5,
+  '300': #64CBF7,
+  '400': #1DB8FC,
+  '500': #009DE0,
+  '600': #0080B8,
+  '700': #02638D,
+  '800': #044662,
+  '900': #003349,
+);
+
+$nupge-navy: (
+  '50': #F0F6FA,
+  '100': #D6EAF5,
+  '200': #A5D6F3,
+  '300': #68BFF3,
+  '400': #23A7F6,
+  '500': #068CDB,
+  '600': #0572B3,
+  '700': #065889,
+  '800': #034A74,
+  '900': #062537,
+);
+
+$nupge-blue: (
+  '50': #F2F4F7,
+  '100': #DDE4EE,
+  '200': #B8C8E0,
+  '300': #89A5D2,
+  '400': #5480C4,
+  '500': #345D9D,
+  '600': #2E528A,
+  '700': #25406A,
+  '800': #1B2E4B,
+  '900': #121C2C,
+);
+
+$nupge-sky: (
+  '50': #F3F6F7,
+  '100': #E0E8EB,
+  '200': #BED2DA,
+  '300': #95B8C6,
+  '400': #5F99AF,
+  '500': #4B8196,
+  '600': #3D6A7A,
+  '700': #30525E,
+  '800': #233A43,
+  '900': #162327,
+);
+
+$nupge-green: (
+  '50': #F5F8F1,
+  '100': #E7F1DA,
+  '200': #CFE9AF,
+  '300': #B2E17A,
+  '400': #94DA3E,
+  '500': #76BC21,
+  '600': #629C1B,
+  '700': #4C7817,
+  '800': #365412,
+  '900': #20310C,
+);
+
+$nupge-lime: (
+  '50': #F9FAF0,
+  '100': #F4F6D5,
+  '200': #F0F5A3,
+  '300': #EDF764,
+  '400': #EDFC1D,
+  '500': #CDDB00,
+  '600': #ACB800,
+  '700': #848D02,
+  '800': #5C6204,
+  '900': #353905,
+);
